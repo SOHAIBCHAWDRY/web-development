@@ -56,7 +56,7 @@ flowchart TD
 
 [![Live Website](https://img.shields.io/badge/Live-Website-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.sweetpeaspace.uk/)
 
-[![Source Code](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github)](YOUR_GITHUB_REPO_LINK)
+[![Source Code](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github)](https://github.com/SOHAIBCHAWDRY/sweetpeaspace)
 
 
 ---
