@@ -1,6 +1,7 @@
 # Web Development Portfolio
 
-A curated collection of websites developed by **Sohaib Chaudhry**, featuring client business websites, professional personal branding, and e-commerce storefront development.
+A collection of client websites, AI-integrated business websites,
+professional portfolios, and e-commerce stores with live website links..
 
 ## Featured Projects
 
