@@ -52,8 +52,11 @@ flowchart TD
     H --> I[Book appointment via Cal.com]
     G -->|No| J[Close or arrange follow-up]
 ```
+### Project Links
 
-[![Visit Website](https://img.shields.io/badge/Live_Website-Sweetpea_Space-167D62?style=for-the-badge)](https://www.sweetpeaspace.uk/)
+[![Live Website](https://img.shields.io/badge/Live-Website-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.sweetpeaspace.uk/)
+
+[![Source Code](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github)](YOUR_GITHUB_REPO_LINK)
 
 
 ---
